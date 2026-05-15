@@ -1,0 +1,501 @@
+LoanID,Age,Income,LoanAmount,CreditScore,MonthsEmployed,NumCreditLines,InterestRate,LoanTerm,DTIRatio,Education,EmploymentType,MaritalStatus,HasMortgage,HasDependents,LoanPurpose,HasCoSigner,Default,LoanDate
+L0001,28,39073,10419,585,215,1,5.91,60,0.16,Master,Part-time,Single,0,0,Home,1,0,2020-07-26
+L0002,48,30160,38214,771,57,2,5.58,36,0.35,Master,Unemployed,Divorced,0,1,Car,1,0,2020-07-01
+L0003,40,83014,51069,672,51,2,9.51,60,0.21,Master,Unemployed,Divorced,0,1,Car,0,1,2020-12-10
+L0004,53,85945,20505,804,223,1,5.31,24,0.53,High School,Self-employed,Single,1,1,Car,0,1,2021-08-10
+L0005,32,142767,17348,522,16,3,9.44,48,0.11,Bachelor,Unemployed,Single,0,1,Car,1,1,2019-06-25
+L0006,39,40567,9296,801,160,4,13.98,36,0.26,PhD,Unemployed,Single,1,1,Business,0,0,2019-10-26
+L0007,52,56252,22134,571,7,5,4.05,24,0.3,High School,Part-time,Married,1,1,Education,0,1,2019-05-25
+L0008,39,125639,11917,704,136,8,12.88,48,0.13,Master,Part-time,Married,0,1,Car,1,1,2019-10-06
+L0009,58,71430,11720,730,77,6,14.97,24,0.32,Master,Self-employed,Divorced,0,1,Business,1,1,2019-05-01
+L0010,38,44822,57905,772,290,2,8.16,12,0.38,PhD,Unemployed,Single,1,1,Car,1,0,2021-03-27
+L0011,36,124289,5662,696,275,5,4.43,60,0.48,PhD,Unemployed,Married,1,1,Personal,0,0,2021-12-13
+L0012,25,66227,48550,479,7,9,14.75,48,0.18,PhD,Unemployed,Single,0,1,Education,1,0,2024-03-02
+L0013,52,106341,19294,417,291,2,9.04,36,0.59,PhD,Full-time,Married,1,1,Business,0,0,2023-03-13
+L0014,25,41721,15991,769,246,10,7.19,48,0.26,Bachelor,Part-time,Married,1,1,Car,0,0,2019-12-23
+L0015,56,120486,43585,423,212,2,6.23,12,0.06,High School,Part-time,Married,0,1,Personal,1,1,2022-10-27
+L0016,48,101770,5627,526,269,1,13.15,24,0.17,Master,Unemployed,Single,0,1,Personal,1,0,2022-01-11
+L0017,27,109650,49393,474,151,9,8.01,48,0.07,Bachelor,Self-employed,Married,0,0,Business,1,1,2022-12-27
+L0018,55,80220,35656,533,9,7,6.18,48,0.43,Master,Self-employed,Divorced,1,1,Personal,1,1,2024-03-11
+L0019,41,125929,29512,747,90,3,7.94,36,0.54,Master,Part-time,Married,1,0,Education,1,0,2021-09-02
+L0020,45,60658,51982,670,173,2,8.94,36,0.34,Bachelor,Part-time,Divorced,0,1,Personal,0,1,2022-01-20
+L0021,43,44192,43222,752,99,3,7.8,60,0.27,Bachelor,Part-time,Divorced,0,1,Education,0,1,2023-09-20
+L0022,23,52468,26710,560,57,3,6.4,48,0.18,Master,Unemployed,Married,0,1,Personal,0,0,2024-03-23
+L0023,26,87376,17983,361,69,3,11.75,36,0.46,High School,Part-time,Divorced,1,0,Car,1,0,2022-11-03
+L0024,28,50507,13448,534,268,8,15.76,60,0.06,PhD,Self-employed,Divorced,0,0,Personal,1,1,2020-05-13
+L0025,45,89424,16902,776,160,7,15.25,60,0.45,Bachelor,Full-time,Single,0,1,Business,0,0,2019-02-14
+L0026,30,139742,37271,606,196,8,15.39,36,0.54,PhD,Part-time,Single,0,1,Home,0,0,2022-09-25
+L0027,47,29540,49208,796,233,5,12.26,12,0.22,High School,Part-time,Single,0,1,Personal,0,1,2022-10-15
+L0028,31,58401,25482,714,265,4,5.82,60,0.46,Bachelor,Unemployed,Divorced,1,0,Home,0,0,2023-09-04
+L0029,31,145823,26530,729,129,9,12.54,12,0.5,PhD,Unemployed,Divorced,1,1,Education,0,1,2022-09-11
+L0030,37,121045,4407,727,90,3,6.31,36,0.12,PhD,Unemployed,Single,1,1,Business,0,0,2022-05-29
+L0031,51,118287,41000,472,202,10,14.77,48,0.45,Bachelor,Full-time,Married,1,0,Business,1,1,2019-02-19
+L0032,51,43684,8196,587,49,3,7.37,48,0.08,Master,Full-time,Single,1,0,Home,0,1,2019-01-25
+L0033,21,138622,14725,701,159,8,12.0,60,0.16,Master,Self-employed,Married,0,1,Business,0,0,2023-06-04
+L0034,23,108553,12789,824,243,7,4.94,48,0.5,Bachelor,Part-time,Divorced,1,1,Car,1,1,2021-02-13
+L0035,41,108511,32803,592,283,10,8.05,48,0.14,PhD,Self-employed,Divorced,1,1,Business,1,1,2022-02-20
+L0036,25,100477,35144,812,260,7,4.82,24,0.14,PhD,Unemployed,Married,0,0,Car,1,0,2023-11-26
+L0037,57,131531,7167,625,37,3,5.57,60,0.22,High School,Part-time,Married,0,0,Education,0,0,2020-08-21
+L0038,57,118912,25111,544,208,10,4.16,24,0.15,Bachelor,Self-employed,Divorced,1,0,Home,1,1,2020-07-13
+L0039,41,141242,27633,628,1,7,11.22,48,0.09,Master,Part-time,Married,0,1,Business,1,1,2020-03-10
+L0040,54,32000,5829,507,175,2,12.58,48,0.29,High School,Unemployed,Divorced,0,0,Personal,0,1,2024-03-18
+L0041,32,65877,8321,689,37,3,5.44,12,0.24,Master,Part-time,Married,0,1,Personal,0,1,2022-04-02
+L0042,26,98652,36980,617,195,4,6.65,24,0.48,Master,Unemployed,Married,1,1,Business,1,0,2021-09-07
+L0043,57,83458,33975,464,32,8,15.01,24,0.44,PhD,Full-time,Married,1,0,Home,1,1,2022-04-27
+L0044,34,30629,28050,546,149,4,5.72,12,0.28,Master,Unemployed,Divorced,0,1,Home,1,1,2023-02-15
+L0045,38,122413,56124,482,220,5,8.65,36,0.17,High School,Full-time,Divorced,0,1,Home,1,0,2023-08-01
+L0046,37,50549,45513,686,181,5,7.82,36,0.55,High School,Full-time,Married,0,0,Home,0,0,2021-03-22
+L0047,56,57411,49715,758,26,1,10.82,12,0.24,PhD,Full-time,Married,1,1,Personal,0,1,2020-02-15
+L0048,54,136895,5612,712,91,1,7.26,24,0.25,High School,Unemployed,Divorced,0,1,Business,1,1,2024-02-18
+L0049,49,127033,19922,844,53,10,5.5,36,0.37,Bachelor,Part-time,Single,1,0,Home,1,0,2021-12-31
+L0050,55,148924,2184,837,167,1,10.88,36,0.43,Bachelor,Unemployed,Married,0,1,Business,0,0,2020-04-03
+L0051,50,109695,47420,730,49,8,7.3,60,0.35,Master,Self-employed,Married,1,1,Home,1,1,2021-06-02
+L0052,53,26046,4952,668,280,5,6.64,24,0.36,High School,Full-time,Married,1,0,Business,0,1,2019-06-20
+L0053,43,67249,36951,468,16,5,15.62,60,0.12,Master,Part-time,Single,1,0,Car,1,1,2020-06-09
+L0054,32,52888,56612,544,151,2,10.28,12,0.36,Bachelor,Self-employed,Married,0,0,Home,1,1,2019-08-05
+L0055,43,95789,21395,394,275,7,14.76,36,0.29,PhD,Full-time,Divorced,0,1,Business,0,0,2023-10-01
+L0056,54,40320,21286,761,24,10,11.35,36,0.23,High School,Full-time,Divorced,0,0,Business,1,1,2019-04-02
+L0057,46,140154,59787,711,200,2,9.13,60,0.59,PhD,Self-employed,Married,1,0,Car,0,1,2019-01-21
+L0058,28,71510,33965,671,134,1,7.99,60,0.12,High School,Unemployed,Single,1,0,Car,1,0,2019-01-13
+L0059,45,125380,23052,825,131,8,14.53,24,0.32,Bachelor,Full-time,Married,0,0,Business,0,0,2022-04-20
+L0060,42,90897,40646,636,101,10,6.74,60,0.44,High School,Self-employed,Single,1,0,Education,1,0,2022-02-18
+L0061,51,80045,56326,426,255,3,12.28,12,0.5,PhD,Unemployed,Divorced,0,1,Business,1,1,2020-10-28
+L0062,23,76434,41747,406,7,5,5.54,36,0.49,Bachelor,Self-employed,Divorced,1,1,Personal,1,1,2022-05-18
+L0063,57,45027,40511,522,136,10,5.93,12,0.58,Master,Part-time,Single,1,0,Education,0,1,2023-02-04
+L0064,57,141347,6851,602,53,3,9.61,60,0.3,PhD,Full-time,Single,1,0,Personal,1,1,2023-08-21
+L0065,25,144818,16388,720,282,10,12.31,48,0.06,High School,Unemployed,Single,0,0,Education,0,1,2023-12-04
+L0066,59,59114,40240,729,69,7,13.62,60,0.19,Bachelor,Unemployed,Married,0,0,Education,1,0,2024-01-04
+L0067,51,128535,17943,623,80,10,7.51,36,0.35,PhD,Part-time,Married,1,1,Education,1,1,2021-02-22
+L0068,52,73779,17665,374,7,9,6.05,60,0.18,Master,Full-time,Single,0,0,Education,0,0,2021-09-24
+L0069,26,130294,18679,427,37,8,7.77,60,0.48,PhD,Part-time,Married,0,1,Home,1,1,2022-01-22
+L0070,26,117379,13826,453,263,1,13.67,36,0.58,PhD,Unemployed,Married,0,0,Personal,1,0,2024-03-04
+L0071,54,38996,22120,626,214,1,10.94,12,0.58,PhD,Unemployed,Single,0,0,Personal,1,1,2019-01-06
+L0072,26,28349,12889,359,109,7,12.12,24,0.36,Bachelor,Unemployed,Divorced,1,0,Business,0,0,2022-04-21
+L0073,42,26545,43580,743,101,10,6.48,36,0.18,High School,Unemployed,Married,0,0,Personal,1,1,2023-07-11
+L0074,45,65466,50054,596,98,3,12.54,48,0.16,PhD,Part-time,Single,1,0,Business,1,0,2024-01-08
+L0075,46,130575,52354,577,41,6,4.81,36,0.59,PhD,Full-time,Married,1,1,Car,1,1,2019-07-15
+L0076,59,117822,5338,559,300,9,4.37,24,0.37,High School,Full-time,Divorced,0,0,Education,0,0,2020-02-03
+L0077,28,43281,26991,846,162,2,4.52,24,0.49,Master,Part-time,Divorced,1,1,Business,0,0,2024-05-25
+L0078,56,100841,15813,540,249,7,7.57,60,0.13,Master,Unemployed,Married,0,1,Home,1,1,2023-11-09
+L0079,51,103785,6772,643,178,2,7.74,60,0.51,Master,Self-employed,Divorced,1,0,Business,1,1,2023-10-28
+L0080,35,62050,6859,654,205,6,7.53,48,0.18,Master,Part-time,Single,1,1,Personal,1,1,2021-07-11
+L0081,27,117083,39621,686,297,8,4.95,12,0.58,PhD,Unemployed,Married,1,1,Business,1,0,2023-12-19
+L0082,59,134225,49570,700,206,9,13.86,60,0.42,Bachelor,Self-employed,Single,0,1,Education,1,1,2021-10-02
+L0083,50,113339,3928,514,249,5,11.93,48,0.45,High School,Unemployed,Divorced,1,1,Personal,1,1,2023-09-23
+L0084,37,91900,42733,438,70,1,5.37,24,0.13,Bachelor,Self-employed,Married,0,1,Education,1,0,2021-08-22
+L0085,35,38659,26448,441,85,8,11.73,24,0.11,Master,Self-employed,Divorced,1,1,Car,1,1,2019-09-07
+L0086,32,87596,31978,717,113,2,6.37,36,0.39,PhD,Part-time,Married,0,1,Education,0,0,2020-03-03
+L0087,31,68470,57609,751,125,1,9.23,24,0.57,Master,Unemployed,Divorced,1,1,Home,1,1,2021-03-10
+L0088,60,68218,11309,514,5,3,6.74,60,0.31,Master,Full-time,Divorced,1,1,Personal,0,1,2022-11-16
+L0089,31,122209,5938,578,281,2,10.39,24,0.25,Bachelor,Unemployed,Divorced,0,1,Home,0,1,2020-03-24
+L0090,23,72844,25000,371,297,3,6.36,48,0.2,Bachelor,Self-employed,Married,0,1,Car,0,0,2021-09-16
+L0091,55,106634,38627,750,75,6,8.69,24,0.33,PhD,Self-employed,Divorced,1,0,Home,1,1,2020-10-14
+L0092,25,92716,44363,355,275,3,15.73,12,0.48,Master,Self-employed,Single,1,0,Personal,1,1,2019-10-20
+L0093,50,121759,11515,716,48,4,11.02,48,0.45,Master,Self-employed,Married,0,0,Home,1,0,2020-02-08
+L0094,40,74068,53401,786,178,5,7.8,24,0.23,PhD,Part-time,Married,1,1,Personal,1,1,2021-08-18
+L0095,33,26184,51306,586,130,3,8.18,12,0.18,PhD,Full-time,Married,0,1,Home,1,1,2022-04-12
+L0096,48,123922,57346,450,256,5,8.4,48,0.32,PhD,Part-time,Single,0,0,Education,1,0,2020-04-06
+L0097,33,107688,44796,711,243,5,7.46,24,0.34,Bachelor,Full-time,Divorced,0,1,Car,0,0,2023-03-22
+L0098,36,71892,2682,600,277,9,11.5,48,0.56,Bachelor,Part-time,Single,0,0,Home,1,1,2023-02-24
+L0099,36,28488,46646,670,296,6,13.17,60,0.59,Master,Unemployed,Single,0,0,Business,0,0,2023-08-13
+L0100,36,145494,52975,621,297,1,12.53,60,0.21,Master,Self-employed,Single,0,0,Personal,1,1,2022-04-29
+L0101,56,141453,51371,495,249,3,9.36,48,0.29,High School,Full-time,Single,0,1,Education,1,1,2022-08-11
+L0102,26,59707,6869,584,106,2,4.05,36,0.51,Bachelor,Part-time,Single,0,0,Business,1,0,2022-01-10
+L0103,51,116072,40264,448,144,4,8.74,24,0.3,PhD,Unemployed,Married,1,0,Car,1,1,2022-03-11
+L0104,34,60859,22273,533,66,4,9.47,48,0.4,High School,Self-employed,Divorced,0,0,Business,0,0,2022-07-30
+L0105,25,40086,16058,358,106,2,7.56,48,0.13,Master,Full-time,Single,0,1,Personal,0,1,2023-02-16
+L0106,50,133442,51813,631,288,3,4.72,24,0.46,PhD,Part-time,Married,1,0,Home,1,1,2022-04-20
+L0107,40,80772,23157,537,221,4,6.94,36,0.51,High School,Unemployed,Divorced,1,1,Personal,1,0,2023-01-11
+L0108,56,115374,5020,840,6,2,12.95,24,0.24,Bachelor,Full-time,Married,0,1,Business,1,1,2022-04-11
+L0109,33,79329,47437,805,99,5,9.7,24,0.58,High School,Unemployed,Married,1,1,Home,1,0,2022-01-14
+L0110,34,108018,44813,635,88,1,9.93,36,0.09,Bachelor,Unemployed,Divorced,1,1,Education,1,1,2020-11-01
+L0111,53,86049,40834,737,152,3,15.41,60,0.36,PhD,Part-time,Single,1,1,Home,1,1,2019-03-05
+L0112,45,90621,17034,616,120,7,7.59,12,0.34,PhD,Unemployed,Divorced,0,0,Personal,1,1,2024-01-12
+L0113,37,36355,3510,753,7,3,14.92,12,0.18,High School,Full-time,Single,1,1,Personal,0,1,2022-06-25
+L0114,32,88801,37980,667,246,3,7.32,60,0.13,Master,Full-time,Married,0,1,Education,0,1,2019-04-25
+L0115,27,102087,46788,515,149,2,13.44,36,0.33,High School,Unemployed,Single,0,1,Car,1,1,2019-11-04
+L0116,23,106072,38146,364,101,7,12.3,12,0.26,Master,Unemployed,Single,0,0,Education,0,0,2019-02-07
+L0117,60,118642,9398,508,125,2,15.43,48,0.2,Bachelor,Unemployed,Married,0,0,Car,1,1,2023-05-26
+L0118,40,77109,11767,584,190,8,12.18,60,0.06,PhD,Full-time,Single,1,1,Education,1,1,2021-10-28
+L0119,28,112986,4250,609,276,4,7.35,60,0.25,Bachelor,Unemployed,Divorced,0,1,Personal,0,0,2019-05-07
+L0120,39,28739,48622,565,299,8,5.06,36,0.39,Bachelor,Unemployed,Married,0,1,Personal,1,1,2019-04-08
+L0121,25,93524,26753,784,282,9,7.99,48,0.47,Master,Full-time,Divorced,1,0,Education,0,1,2024-03-01
+L0122,27,29218,45081,382,184,3,14.33,12,0.22,High School,Part-time,Single,1,1,Personal,0,1,2024-05-21
+L0123,48,92951,11550,671,146,10,7.21,36,0.22,High School,Unemployed,Single,0,1,Home,1,1,2023-08-01
+L0124,49,49238,35219,515,204,2,9.04,24,0.27,High School,Full-time,Divorced,0,1,Personal,0,1,2022-12-15
+L0125,46,41069,55381,661,116,4,8.86,60,0.44,High School,Unemployed,Divorced,0,1,Home,0,1,2020-07-01
+L0126,39,129186,40315,499,139,6,14.63,24,0.57,Bachelor,Full-time,Divorced,0,1,Education,0,1,2020-11-18
+L0127,50,119092,9142,677,56,2,7.65,48,0.21,High School,Unemployed,Divorced,0,1,Car,0,0,2021-04-22
+L0128,27,94270,35690,467,232,5,13.56,48,0.39,High School,Full-time,Married,1,0,Home,0,1,2023-01-09
+L0129,58,126488,8251,382,199,3,15.46,36,0.11,Master,Part-time,Single,0,0,Education,1,0,2021-04-16
+L0130,60,139904,28820,645,274,1,13.13,48,0.19,High School,Full-time,Divorced,0,0,Business,0,0,2021-10-27
+L0131,23,79559,40903,511,25,10,5.71,24,0.18,Bachelor,Self-employed,Single,0,1,Education,1,0,2020-11-24
+L0132,59,45774,34076,600,33,8,15.53,48,0.25,Bachelor,Self-employed,Divorced,1,0,Business,1,1,2023-09-07
+L0133,23,66132,26609,647,117,3,5.02,60,0.29,High School,Full-time,Married,1,0,Education,0,1,2022-05-16
+L0134,43,115335,3578,637,259,4,5.89,24,0.07,PhD,Unemployed,Single,0,1,Education,0,1,2023-06-27
+L0135,56,62690,7152,579,74,7,5.37,48,0.24,Master,Full-time,Single,1,1,Home,0,1,2021-08-04
+L0136,43,137622,8843,708,170,6,15.29,24,0.17,High School,Unemployed,Single,1,1,Car,1,1,2022-10-14
+L0137,28,127987,45870,387,236,1,12.2,24,0.22,PhD,Self-employed,Divorced,0,0,Car,1,0,2021-07-12
+L0138,31,93243,9451,528,293,5,14.63,60,0.45,PhD,Unemployed,Married,0,0,Personal,1,0,2020-06-23
+L0139,33,35090,36051,635,49,3,5.53,12,0.21,PhD,Unemployed,Single,0,0,Business,1,0,2024-01-14
+L0140,53,52284,40747,837,9,1,14.37,36,0.52,Master,Unemployed,Married,1,0,Personal,0,1,2022-09-14
+L0141,59,28238,54872,743,156,2,11.33,24,0.48,Bachelor,Part-time,Married,1,1,Personal,0,0,2021-05-02
+L0142,35,77968,18125,397,162,8,6.16,48,0.38,High School,Unemployed,Single,0,1,Home,0,0,2020-09-15
+L0143,36,31679,34130,756,132,9,13.88,24,0.5,Bachelor,Unemployed,Married,1,0,Home,0,0,2024-04-06
+L0144,35,53142,31932,704,80,3,12.9,12,0.43,High School,Full-time,Married,0,1,Education,0,1,2019-08-07
+L0145,35,135513,8256,496,185,5,12.7,60,0.12,PhD,Part-time,Single,1,0,Car,0,0,2023-06-18
+L0146,25,143136,37435,845,264,8,12.87,24,0.45,High School,Part-time,Single,0,0,Education,1,0,2020-09-13
+L0147,53,41967,24907,635,148,10,14.81,60,0.13,PhD,Full-time,Single,1,0,Business,0,1,2024-03-27
+L0148,32,31490,46668,490,128,9,9.12,24,0.4,Bachelor,Self-employed,Divorced,0,0,Education,1,0,2022-12-09
+L0149,22,92024,22638,574,194,6,8.73,48,0.48,Master,Part-time,Divorced,0,1,Home,0,0,2019-07-05
+L0150,40,125672,4975,378,106,10,5.43,24,0.34,High School,Part-time,Divorced,0,1,Home,0,1,2021-07-22
+L0151,32,148779,17607,395,291,3,9.38,36,0.3,Bachelor,Unemployed,Married,1,1,Personal,1,0,2024-05-08
+L0152,41,39794,11873,550,50,9,8.09,12,0.24,Bachelor,Part-time,Married,0,0,Education,0,0,2021-05-16
+L0153,41,130534,53642,779,137,9,15.11,12,0.33,Master,Part-time,Married,1,1,Education,1,1,2023-02-12
+L0154,58,41625,14874,732,197,9,5.76,60,0.46,Master,Self-employed,Divorced,0,0,Car,1,1,2020-07-14
+L0155,35,43576,21323,713,34,3,12.25,12,0.39,Bachelor,Self-employed,Divorced,1,0,Home,1,0,2021-09-01
+L0156,45,126182,27118,506,194,2,10.27,60,0.55,Master,Part-time,Married,0,0,Personal,0,0,2020-05-13
+L0157,41,88933,32439,668,270,1,5.32,36,0.42,PhD,Self-employed,Divorced,0,1,Education,0,0,2023-05-02
+L0158,23,89400,30880,740,208,4,8.68,24,0.36,PhD,Full-time,Married,1,0,Home,1,0,2023-04-25
+L0159,36,125385,42350,410,39,7,15.07,12,0.11,PhD,Full-time,Single,0,0,Personal,1,0,2024-03-05
+L0160,31,72803,27296,669,114,5,13.63,24,0.21,High School,Unemployed,Single,1,0,Home,0,0,2023-08-04
+L0161,47,148656,30468,637,119,8,11.26,36,0.25,High School,Self-employed,Divorced,0,1,Business,1,0,2019-11-29
+L0162,60,90596,59056,383,298,9,14.0,60,0.28,High School,Part-time,Single,1,0,Car,0,0,2021-11-14
+L0163,45,137626,41237,428,20,8,7.35,12,0.23,Bachelor,Unemployed,Divorced,0,1,Car,0,0,2024-02-23
+L0164,34,115567,4256,649,63,8,7.79,24,0.59,Master,Self-employed,Divorced,1,1,Business,1,0,2021-01-06
+L0165,36,141943,23502,643,8,2,10.68,24,0.31,Master,Self-employed,Married,0,1,Business,0,0,2020-11-16
+L0166,45,83313,20652,752,185,10,15.51,48,0.05,Master,Full-time,Married,1,1,Car,0,1,2023-02-20
+L0167,54,121566,53867,628,65,4,10.25,12,0.09,High School,Self-employed,Divorced,1,0,Home,1,0,2021-08-05
+L0168,35,139962,43364,784,289,8,11.16,60,0.45,PhD,Self-employed,Single,0,1,Car,0,1,2023-12-25
+L0169,44,61233,24882,748,210,10,9.78,12,0.24,Master,Full-time,Divorced,0,1,Home,0,0,2019-08-06
+L0170,21,60375,24988,740,221,7,6.57,24,0.18,Master,Full-time,Married,0,1,Business,1,0,2022-03-31
+L0171,54,93214,17558,655,266,2,8.01,48,0.48,Master,Part-time,Divorced,1,0,Business,1,1,2022-09-10
+L0172,35,121755,43647,407,158,9,5.6,36,0.56,PhD,Full-time,Single,0,1,Personal,1,0,2024-06-20
+L0173,46,78102,43772,666,259,3,9.39,48,0.1,PhD,Unemployed,Divorced,0,0,Car,0,0,2020-05-28
+L0174,32,29582,33702,689,235,9,9.86,12,0.5,High School,Part-time,Married,0,0,Education,0,1,2023-01-23
+L0175,38,67171,46579,786,150,10,4.13,48,0.11,Bachelor,Full-time,Divorced,1,0,Home,0,1,2019-04-07
+L0176,57,27064,42300,677,8,8,6.9,12,0.59,PhD,Part-time,Married,1,1,Education,0,1,2023-01-14
+L0177,54,94827,41533,619,146,5,5.95,48,0.16,Master,Part-time,Married,0,1,Car,1,0,2019-09-10
+L0178,58,44055,15904,779,138,8,8.33,48,0.1,High School,Self-employed,Divorced,1,1,Car,1,1,2023-08-01
+L0179,37,115279,28851,725,132,1,15.24,48,0.32,Master,Part-time,Married,0,1,Home,1,0,2019-11-09
+L0180,56,124210,40551,846,111,10,6.63,24,0.42,High School,Full-time,Married,1,0,Personal,0,0,2021-12-07
+L0181,36,51914,43192,719,230,8,4.72,12,0.43,PhD,Part-time,Single,1,0,Car,1,1,2022-05-15
+L0182,46,125866,47062,515,85,10,13.27,24,0.41,Master,Unemployed,Single,1,0,Car,1,1,2023-02-22
+L0183,52,127449,38027,358,214,8,12.07,60,0.23,PhD,Self-employed,Married,0,1,Personal,1,1,2024-05-07
+L0184,56,29220,46666,551,80,7,7.56,48,0.11,High School,Self-employed,Married,0,1,Education,1,0,2021-09-13
+L0185,36,77427,22501,757,185,3,6.23,12,0.23,Master,Self-employed,Married,0,0,Education,0,1,2023-07-15
+L0186,29,108320,39943,837,240,8,10.0,12,0.15,PhD,Unemployed,Divorced,0,1,Car,0,0,2021-08-08
+L0187,36,70800,11256,755,63,3,14.14,24,0.07,High School,Unemployed,Divorced,0,1,Car,1,0,2020-10-13
+L0188,25,139376,59379,668,269,10,8.11,12,0.13,Master,Part-time,Single,0,0,Car,1,1,2023-05-06
+L0189,60,120145,37048,385,70,7,6.39,36,0.55,PhD,Part-time,Married,0,1,Home,1,1,2022-02-12
+L0190,47,86627,56505,363,176,8,11.83,24,0.31,Bachelor,Full-time,Divorced,0,0,Home,0,1,2019-09-04
+L0191,21,36472,17247,725,266,9,11.31,36,0.43,Master,Full-time,Single,0,0,Home,0,0,2022-01-10
+L0192,39,65654,27202,549,43,7,12.2,36,0.21,PhD,Unemployed,Divorced,0,0,Home,1,0,2020-10-26
+L0193,29,50951,3223,457,119,8,5.97,60,0.18,Bachelor,Full-time,Married,0,0,Personal,1,0,2022-08-17
+L0194,55,69881,21800,365,60,5,8.84,36,0.44,Bachelor,Unemployed,Single,1,0,Home,1,1,2020-03-27
+L0195,46,87749,53317,381,211,9,13.79,24,0.46,PhD,Part-time,Married,0,1,Business,0,1,2021-01-18
+L0196,37,33551,22521,480,231,8,12.8,24,0.52,Master,Part-time,Divorced,0,1,Home,0,0,2019-02-18
+L0197,27,51466,54558,594,17,10,6.58,24,0.43,Master,Full-time,Single,1,1,Personal,0,1,2020-05-04
+L0198,60,135470,37963,447,246,8,8.85,48,0.56,High School,Full-time,Single,0,0,Car,0,1,2020-11-01
+L0199,60,97354,9152,367,2,5,9.23,24,0.58,Bachelor,Unemployed,Single,1,0,Personal,0,1,2020-01-16
+L0200,43,111575,44766,441,255,8,15.83,12,0.18,High School,Self-employed,Single,1,1,Car,1,1,2022-02-20
+L0201,39,117035,45393,706,280,2,10.4,12,0.21,High School,Unemployed,Divorced,1,1,Education,1,1,2024-05-20
+L0202,45,98754,11864,788,148,6,5.35,24,0.15,PhD,Full-time,Single,0,0,Personal,0,1,2023-11-05
+L0203,30,98341,15759,501,175,9,15.07,60,0.36,Master,Full-time,Single,0,1,Personal,0,0,2021-10-02
+L0204,29,138849,51660,633,191,3,13.14,24,0.55,PhD,Unemployed,Single,0,1,Car,0,0,2020-01-11
+L0205,47,70020,23010,834,108,5,12.88,60,0.4,Bachelor,Full-time,Married,1,1,Car,0,1,2023-03-23
+L0206,44,39745,52956,516,13,3,12.99,48,0.37,Bachelor,Self-employed,Divorced,0,1,Car,1,1,2020-01-16
+L0207,22,131029,3141,777,158,6,15.93,60,0.52,Bachelor,Unemployed,Single,1,0,Education,0,0,2020-11-27
+L0208,55,118696,2924,530,276,3,11.17,48,0.54,Master,Unemployed,Divorced,1,1,Home,1,1,2023-02-03
+L0209,25,72208,45508,545,1,8,8.48,48,0.41,Master,Full-time,Divorced,1,0,Home,1,0,2019-05-24
+L0210,51,100233,30307,382,244,8,5.83,12,0.59,Bachelor,Part-time,Divorced,1,1,Personal,1,0,2019-11-08
+L0211,53,51477,50070,741,260,3,9.67,12,0.47,PhD,Part-time,Married,1,1,Business,1,0,2024-04-15
+L0212,49,56236,32308,557,121,10,4.53,36,0.3,Bachelor,Self-employed,Divorced,1,0,Car,0,0,2022-06-14
+L0213,28,97467,15427,409,62,8,11.87,12,0.43,High School,Full-time,Married,1,0,Car,1,1,2019-07-12
+L0214,26,35456,30582,599,219,7,6.88,48,0.17,High School,Full-time,Divorced,1,0,Car,0,1,2022-04-18
+L0215,34,119230,54006,529,251,3,14.83,12,0.46,Bachelor,Part-time,Married,1,0,Business,0,0,2021-11-13
+L0216,33,77058,48326,741,242,3,15.33,36,0.27,PhD,Unemployed,Divorced,1,1,Car,0,0,2020-06-26
+L0217,50,141758,15428,528,51,4,6.11,24,0.18,High School,Part-time,Divorced,0,0,Home,0,1,2019-06-06
+L0218,23,44840,55292,724,91,7,11.0,36,0.06,High School,Part-time,Single,0,0,Personal,0,1,2023-05-21
+L0219,26,60269,41543,473,74,1,6.83,24,0.35,High School,Self-employed,Married,1,1,Car,0,0,2021-03-13
+L0220,26,103878,38173,793,267,10,6.89,60,0.38,High School,Part-time,Divorced,1,0,Personal,1,1,2020-01-19
+L0221,52,70608,41518,364,185,1,6.02,60,0.53,Bachelor,Part-time,Divorced,1,1,Education,1,1,2021-10-26
+L0222,33,51901,3524,733,274,2,13.1,36,0.14,Master,Full-time,Single,0,0,Business,0,1,2023-07-24
+L0223,49,57506,33892,566,278,3,15.52,24,0.38,PhD,Self-employed,Single,0,0,Home,0,0,2021-07-23
+L0224,30,97857,26332,456,149,6,14.15,24,0.54,Bachelor,Unemployed,Married,0,1,Personal,1,0,2020-10-04
+L0225,51,145503,46366,632,132,5,8.75,36,0.59,Bachelor,Self-employed,Married,0,1,Home,0,1,2023-08-30
+L0226,21,72057,21910,836,220,4,14.84,12,0.3,PhD,Unemployed,Single,0,0,Personal,0,0,2019-04-10
+L0227,28,136569,45779,816,75,4,5.77,48,0.35,Master,Self-employed,Divorced,0,0,Business,1,0,2023-07-07
+L0228,51,52834,9018,566,44,8,8.49,12,0.36,Bachelor,Unemployed,Single,1,1,Home,1,1,2020-10-14
+L0229,53,102987,52170,596,62,5,8.09,24,0.22,Master,Unemployed,Divorced,1,1,Personal,1,1,2021-03-20
+L0230,58,117720,34467,424,85,5,8.45,12,0.06,PhD,Part-time,Married,1,1,Car,0,0,2022-10-26
+L0231,59,98199,43341,727,230,9,15.58,36,0.59,Master,Part-time,Divorced,1,1,Car,0,1,2019-03-22
+L0232,31,105970,40067,442,262,10,5.27,24,0.54,High School,Self-employed,Single,0,0,Personal,0,0,2021-03-03
+L0233,49,59324,11063,623,277,1,5.19,60,0.48,Bachelor,Part-time,Divorced,0,1,Car,1,0,2024-05-17
+L0234,37,25008,41856,774,112,4,13.1,48,0.06,PhD,Full-time,Divorced,0,1,Business,0,0,2020-03-03
+L0235,23,80532,24068,367,48,10,14.94,12,0.32,Master,Part-time,Divorced,1,1,Car,0,0,2020-08-18
+L0236,58,120033,42654,455,222,4,13.18,60,0.34,Bachelor,Full-time,Married,1,0,Education,1,0,2022-11-04
+L0237,25,125773,36985,681,55,3,14.97,24,0.09,Master,Self-employed,Divorced,1,0,Car,0,1,2023-10-06
+L0238,48,97562,27560,711,206,8,8.91,60,0.3,Bachelor,Unemployed,Single,0,0,Car,1,0,2023-11-14
+L0239,60,25300,38968,678,103,4,10.2,24,0.06,High School,Self-employed,Single,0,1,Car,0,1,2019-03-27
+L0240,33,129210,38278,467,173,8,6.64,36,0.39,PhD,Full-time,Single,0,0,Personal,1,1,2019-05-30
+L0241,35,72689,4439,466,282,5,8.63,12,0.11,High School,Self-employed,Married,0,0,Education,0,1,2020-04-02
+L0242,30,26442,39100,718,28,9,11.59,24,0.57,Master,Unemployed,Divorced,1,0,Business,0,0,2022-03-22
+L0243,33,64615,52119,828,295,4,14.04,12,0.42,Bachelor,Self-employed,Single,0,1,Personal,1,1,2024-03-18
+L0244,23,110476,55489,741,16,2,13.46,48,0.31,PhD,Part-time,Divorced,1,0,Car,1,0,2022-11-07
+L0245,60,94752,24675,470,213,3,10.13,24,0.12,Bachelor,Full-time,Married,1,1,Home,1,1,2022-03-14
+L0246,31,81254,16745,405,119,4,12.88,48,0.49,Bachelor,Self-employed,Single,0,1,Car,0,1,2021-06-02
+L0247,31,80386,25056,684,47,10,13.73,24,0.53,PhD,Full-time,Married,1,0,Personal,0,0,2020-06-18
+L0248,38,142329,59715,774,50,4,7.2,12,0.57,Bachelor,Part-time,Divorced,1,0,Business,0,0,2021-10-03
+L0249,40,101278,28629,786,193,5,12.08,36,0.18,Bachelor,Full-time,Divorced,0,1,Home,1,0,2021-08-05
+L0250,31,58901,43457,475,170,2,8.91,24,0.41,High School,Unemployed,Single,1,1,Personal,1,0,2019-04-14
+L0251,60,98535,58936,552,121,7,10.02,12,0.11,Bachelor,Full-time,Divorced,0,0,Personal,0,1,2019-01-18
+L0252,43,80584,17952,455,247,5,9.14,48,0.56,Bachelor,Unemployed,Single,0,1,Education,1,0,2019-08-31
+L0253,60,51432,9077,499,10,3,4.29,60,0.1,PhD,Part-time,Single,1,0,Home,0,0,2021-10-29
+L0254,36,51035,50052,392,258,6,9.28,12,0.21,PhD,Self-employed,Single,1,1,Car,1,0,2023-04-29
+L0255,35,91823,50599,688,1,5,15.42,48,0.4,Master,Full-time,Married,1,0,Personal,0,1,2022-05-30
+L0256,41,125553,26851,725,290,9,10.36,12,0.18,Master,Unemployed,Divorced,1,1,Personal,1,1,2024-03-17
+L0257,30,80249,48844,728,128,1,5.9,24,0.06,PhD,Full-time,Married,0,1,Car,1,0,2019-09-01
+L0258,23,112013,6789,569,225,8,5.31,24,0.21,Master,Full-time,Married,1,1,Personal,0,1,2021-10-12
+L0259,52,35691,13093,649,160,5,10.86,48,0.11,PhD,Part-time,Single,1,0,Car,0,1,2020-03-26
+L0260,21,29079,10504,405,10,9,4.55,60,0.29,Master,Part-time,Married,1,0,Home,1,0,2021-01-27
+L0261,46,47075,26134,741,136,6,14.49,48,0.22,Master,Unemployed,Divorced,0,1,Education,0,1,2020-10-08
+L0262,52,108989,34572,419,120,6,4.98,24,0.17,Bachelor,Full-time,Married,1,0,Business,0,0,2023-04-28
+L0263,52,147357,7582,702,141,10,10.57,60,0.27,Bachelor,Part-time,Divorced,0,0,Car,1,0,2019-10-01
+L0264,52,134531,55163,458,167,5,10.89,24,0.48,High School,Self-employed,Married,1,1,Education,0,0,2020-05-29
+L0265,42,93924,23942,567,52,5,9.09,12,0.33,High School,Self-employed,Divorced,0,0,Education,1,1,2023-09-12
+L0266,31,79124,37592,628,24,5,6.17,36,0.49,High School,Part-time,Divorced,0,1,Home,0,1,2024-03-17
+L0267,60,98843,58440,807,133,3,10.1,48,0.53,PhD,Unemployed,Married,0,0,Business,0,0,2019-12-17
+L0268,41,104477,44659,709,48,6,4.08,12,0.57,PhD,Self-employed,Divorced,1,1,Home,0,0,2020-06-07
+L0269,60,127643,37414,519,191,3,10.46,12,0.18,High School,Self-employed,Divorced,1,0,Business,1,1,2023-07-12
+L0270,28,99625,26527,553,120,3,15.07,48,0.32,Bachelor,Self-employed,Single,1,0,Education,1,1,2022-09-17
+L0271,34,44290,13079,578,135,2,14.53,12,0.08,Master,Full-time,Divorced,1,0,Business,0,1,2023-11-03
+L0272,40,29552,48240,474,37,10,4.2,36,0.48,Bachelor,Self-employed,Married,0,1,Business,0,0,2020-03-02
+L0273,51,99909,17958,804,85,7,11.54,12,0.36,Bachelor,Unemployed,Divorced,0,0,Home,1,0,2021-02-24
+L0274,43,58759,19848,614,249,7,9.81,60,0.23,PhD,Unemployed,Single,0,0,Home,1,1,2022-03-10
+L0275,52,31084,57667,712,24,1,10.58,60,0.3,Master,Full-time,Single,0,0,Personal,0,0,2019-10-30
+L0276,56,85342,59529,409,199,6,15.04,48,0.11,Bachelor,Unemployed,Divorced,0,1,Car,1,1,2019-01-28
+L0277,43,77178,43630,408,85,5,14.35,48,0.16,PhD,Part-time,Married,0,1,Personal,0,1,2023-07-13
+L0278,46,28606,16328,686,140,9,11.48,36,0.11,Bachelor,Part-time,Divorced,1,0,Business,1,1,2022-08-26
+L0279,27,27197,26796,580,229,8,7.34,12,0.16,Master,Self-employed,Married,1,0,Education,1,1,2023-11-17
+L0280,25,93438,9766,848,124,8,9.47,24,0.16,Bachelor,Unemployed,Single,1,0,Education,1,1,2024-02-07
+L0281,27,129885,58649,373,175,4,12.14,60,0.12,PhD,Self-employed,Divorced,1,1,Home,0,1,2023-10-28
+L0282,41,61645,41035,614,4,2,10.96,24,0.37,PhD,Full-time,Divorced,1,1,Car,1,0,2024-05-25
+L0283,24,96293,28422,428,39,1,10.8,60,0.12,PhD,Full-time,Divorced,0,1,Personal,1,1,2023-06-23
+L0284,45,98426,42187,612,7,8,8.82,60,0.3,PhD,Part-time,Divorced,1,0,Home,1,1,2024-02-19
+L0285,54,43800,21676,735,77,6,4.35,24,0.52,High School,Part-time,Divorced,1,1,Car,0,0,2024-03-28
+L0286,55,28640,56439,488,63,6,10.14,24,0.11,Master,Self-employed,Divorced,0,1,Business,1,0,2019-01-18
+L0287,58,144273,47389,773,138,3,10.53,60,0.35,PhD,Part-time,Divorced,1,0,Business,1,0,2022-08-28
+L0288,33,56444,44288,731,270,2,9.69,12,0.18,Master,Part-time,Single,1,1,Home,0,1,2023-09-12
+L0289,52,31312,13453,379,288,2,6.23,12,0.05,Bachelor,Self-employed,Divorced,0,1,Education,1,0,2021-07-24
+L0290,21,40226,12774,658,133,5,5.18,60,0.2,PhD,Full-time,Married,0,1,Home,1,1,2023-12-14
+L0291,21,69037,35281,648,210,3,4.97,12,0.54,PhD,Part-time,Married,1,1,Education,0,0,2019-08-06
+L0292,48,132130,54740,698,29,7,11.85,24,0.12,Master,Part-time,Divorced,1,1,Personal,0,0,2019-01-23
+L0293,34,91899,23628,507,1,7,5.73,60,0.23,Master,Part-time,Single,1,1,Car,1,0,2023-06-02
+L0294,57,25781,47526,576,22,9,4.88,24,0.3,Master,Self-employed,Single,1,0,Business,0,0,2023-10-04
+L0295,51,137497,12126,847,199,9,4.61,36,0.19,High School,Unemployed,Divorced,0,1,Education,0,0,2021-05-09
+L0296,57,148008,26541,677,163,2,15.45,12,0.37,Bachelor,Full-time,Married,0,0,Business,0,1,2020-11-15
+L0297,51,47293,58573,719,249,10,8.19,48,0.58,Master,Part-time,Divorced,1,1,Home,1,0,2023-05-06
+L0298,44,107927,33421,598,152,2,7.9,24,0.47,Master,Full-time,Married,0,1,Education,0,0,2019-12-03
+L0299,37,131250,38777,645,206,10,4.89,24,0.07,Bachelor,Full-time,Married,0,1,Education,1,0,2022-06-18
+L0300,49,34140,12374,406,116,3,15.8,36,0.1,PhD,Unemployed,Divorced,1,1,Business,0,1,2023-04-28
+L0301,34,59382,58004,464,176,1,9.43,24,0.18,Master,Full-time,Married,1,0,Personal,1,0,2021-04-11
+L0302,47,109300,21288,449,188,5,12.75,60,0.36,High School,Self-employed,Single,1,1,Personal,0,1,2019-02-18
+L0303,40,130194,53452,673,195,8,9.81,60,0.34,Master,Part-time,Divorced,0,1,Home,0,1,2019-01-27
+L0304,48,49746,6209,567,89,2,14.1,24,0.44,Bachelor,Full-time,Divorced,1,0,Business,1,0,2020-05-23
+L0305,43,73415,59794,474,254,10,7.71,36,0.58,High School,Full-time,Married,0,1,Business,1,1,2019-06-04
+L0306,48,113315,2605,631,19,5,10.63,12,0.34,Bachelor,Self-employed,Divorced,1,1,Car,1,0,2020-05-10
+L0307,36,40061,45710,609,219,10,6.63,60,0.19,Bachelor,Part-time,Married,0,0,Education,0,0,2020-08-22
+L0308,55,132222,22269,534,161,5,8.45,60,0.49,Bachelor,Full-time,Married,0,1,Car,0,0,2023-03-13
+L0309,58,126262,40782,371,10,7,4.71,36,0.51,Master,Part-time,Divorced,0,0,Personal,0,1,2020-11-27
+L0310,32,106428,14158,672,149,1,5.46,48,0.09,Master,Full-time,Married,0,1,Business,1,1,2022-01-30
+L0311,24,108185,26450,463,83,7,15.83,36,0.29,Bachelor,Self-employed,Single,0,1,Business,1,0,2019-05-04
+L0312,49,62353,48433,510,23,3,8.14,48,0.29,PhD,Self-employed,Married,1,0,Car,1,0,2023-02-27
+L0313,51,49449,47123,761,97,4,9.27,36,0.49,Master,Self-employed,Single,1,0,Home,1,0,2023-05-02
+L0314,28,85080,18444,830,292,10,9.14,12,0.31,Master,Self-employed,Divorced,0,0,Car,0,1,2022-06-28
+L0315,54,95760,24576,702,233,10,14.48,36,0.54,High School,Part-time,Divorced,0,0,Car,1,1,2021-05-30
+L0316,56,100670,33348,767,185,10,11.43,24,0.15,Master,Unemployed,Married,1,1,Personal,0,1,2023-04-18
+L0317,27,135153,22474,772,42,9,14.48,48,0.16,High School,Self-employed,Divorced,0,1,Car,1,1,2022-03-07
+L0318,48,127033,29645,642,77,5,5.3,24,0.2,High School,Part-time,Divorced,0,1,Education,0,1,2021-03-07
+L0319,56,98865,35373,827,291,10,8.89,24,0.08,Bachelor,Full-time,Married,1,1,Personal,1,1,2022-04-02
+L0320,43,97051,46867,786,26,7,4.65,36,0.55,PhD,Full-time,Married,0,1,Home,0,0,2023-04-04
+L0321,59,109191,10884,723,97,3,10.55,24,0.56,High School,Part-time,Married,1,1,Education,0,0,2020-11-03
+L0322,54,49785,51469,554,11,9,14.95,36,0.46,Bachelor,Self-employed,Divorced,0,0,Personal,1,1,2019-03-27
+L0323,44,139293,54085,694,261,1,12.99,60,0.19,Bachelor,Unemployed,Single,1,1,Home,0,0,2021-09-18
+L0324,45,102120,48753,755,177,6,8.65,60,0.06,PhD,Self-employed,Divorced,0,0,Home,0,1,2022-01-24
+L0325,33,88464,43506,572,172,7,6.18,24,0.44,Master,Full-time,Married,0,1,Personal,0,0,2023-12-11
+L0326,45,64269,25384,583,112,5,11.58,24,0.44,Master,Full-time,Single,1,1,Personal,1,0,2020-12-06
+L0327,34,125473,40080,607,7,1,9.58,24,0.5,Bachelor,Full-time,Married,0,0,Home,0,0,2021-09-08
+L0328,27,64792,53166,413,235,10,5.53,36,0.08,High School,Self-employed,Married,0,0,Car,0,1,2021-05-21
+L0329,53,33113,5393,738,157,7,6.5,36,0.36,PhD,Part-time,Married,0,0,Home,0,1,2023-05-10
+L0330,32,109712,2668,554,92,7,5.97,60,0.2,High School,Part-time,Single,1,1,Home,0,1,2020-06-16
+L0331,60,134920,17579,591,122,6,14.79,24,0.3,High School,Part-time,Divorced,1,0,Business,0,0,2022-04-04
+L0332,57,55761,48601,709,57,2,14.32,36,0.54,Bachelor,Unemployed,Divorced,0,1,Home,1,0,2023-12-08
+L0333,43,50583,5081,524,130,3,12.93,24,0.43,High School,Self-employed,Married,0,0,Business,0,1,2019-12-05
+L0334,23,57214,24929,547,130,7,11.38,48,0.39,PhD,Self-employed,Single,0,1,Home,1,0,2021-05-02
+L0335,48,131035,49689,753,5,2,11.95,24,0.41,PhD,Part-time,Divorced,1,0,Business,1,1,2022-08-15
+L0336,52,85499,7151,441,211,5,10.8,48,0.58,Bachelor,Part-time,Single,0,1,Home,0,1,2022-04-24
+L0337,21,70134,39018,533,266,7,9.14,12,0.19,Bachelor,Part-time,Divorced,0,0,Home,0,0,2024-03-15
+L0338,45,41430,31564,409,61,5,4.47,36,0.3,PhD,Unemployed,Divorced,1,0,Business,0,1,2024-06-15
+L0339,33,101544,38328,457,292,8,13.93,24,0.17,Master,Full-time,Married,1,1,Car,1,1,2021-08-19
+L0340,56,115196,37109,547,108,9,4.14,48,0.07,Master,Self-employed,Married,1,0,Personal,1,1,2023-09-29
+L0341,27,69480,14580,411,89,10,8.19,12,0.22,PhD,Part-time,Married,0,1,Business,1,1,2020-02-07
+L0342,51,97021,33156,747,60,1,4.15,60,0.19,High School,Unemployed,Married,1,0,Education,1,1,2023-08-02
+L0343,58,78038,24100,512,161,3,8.52,12,0.22,High School,Full-time,Single,0,1,Business,1,0,2020-12-20
+L0344,28,128635,35996,489,27,6,12.61,48,0.39,Bachelor,Self-employed,Divorced,0,1,Car,1,1,2020-08-04
+L0345,44,53061,36347,550,135,1,10.81,24,0.58,High School,Full-time,Divorced,1,0,Education,0,1,2024-04-12
+L0346,28,109226,38132,465,135,10,11.61,48,0.51,Bachelor,Part-time,Married,1,1,Car,0,1,2023-06-20
+L0347,31,36482,34846,696,53,7,4.96,60,0.43,Bachelor,Unemployed,Single,1,1,Personal,0,0,2021-12-26
+L0348,43,126197,50106,796,95,10,8.66,60,0.06,High School,Full-time,Married,1,0,Home,1,0,2023-10-25
+L0349,34,55801,22535,836,178,1,8.65,12,0.48,Bachelor,Part-time,Divorced,1,0,Business,1,0,2023-11-24
+L0350,39,48686,59108,428,230,5,11.68,36,0.45,High School,Part-time,Married,0,1,Personal,0,1,2023-03-25
+L0351,37,63366,23874,504,27,9,12.56,12,0.13,Bachelor,Full-time,Divorced,0,1,Business,1,0,2021-10-19
+L0352,44,105121,55159,583,108,6,10.2,24,0.52,PhD,Self-employed,Divorced,1,0,Education,0,1,2021-08-09
+L0353,42,74506,32794,703,207,2,13.91,12,0.38,Master,Unemployed,Married,0,1,Business,0,1,2022-10-18
+L0354,55,28180,18321,529,251,1,10.47,48,0.49,Bachelor,Part-time,Single,0,1,Home,0,0,2020-07-24
+L0355,32,74884,31844,379,166,10,9.83,60,0.38,High School,Part-time,Divorced,0,1,Car,1,0,2021-03-27
+L0356,48,54677,9837,655,223,8,7.76,48,0.47,High School,Part-time,Married,0,1,Car,1,1,2023-06-01
+L0357,55,63936,33307,657,105,5,10.68,36,0.31,High School,Unemployed,Divorced,0,0,Education,1,0,2023-06-09
+L0358,28,38916,37631,533,202,8,6.8,48,0.35,High School,Full-time,Divorced,0,1,Personal,0,1,2023-07-12
+L0359,29,122982,3253,599,92,5,15.4,48,0.58,Master,Part-time,Divorced,0,0,Personal,0,0,2019-04-20
+L0360,29,109020,58416,383,77,6,15.3,24,0.6,Bachelor,Self-employed,Divorced,0,0,Home,1,1,2023-04-07
+L0361,57,49440,50463,510,66,5,14.48,48,0.19,Bachelor,Part-time,Divorced,1,0,Education,1,1,2021-04-10
+L0362,55,65006,9381,752,67,4,15.07,60,0.52,Bachelor,Full-time,Married,1,0,Education,0,1,2021-11-23
+L0363,60,63157,43614,736,296,1,12.87,60,0.41,High School,Self-employed,Married,1,1,Business,0,0,2021-10-05
+L0364,38,54310,37358,662,268,9,8.07,36,0.46,High School,Unemployed,Single,1,0,Education,1,0,2023-10-31
+L0365,21,115885,27532,513,158,5,4.91,48,0.49,High School,Full-time,Married,0,0,Education,0,0,2021-01-09
+L0366,30,103034,20697,528,71,10,14.11,24,0.21,PhD,Unemployed,Married,1,0,Car,0,0,2023-05-30
+L0367,30,137343,45155,773,194,9,13.95,60,0.18,High School,Part-time,Single,0,0,Business,0,1,2024-05-11
+L0368,23,47783,38642,378,202,10,5.63,36,0.54,High School,Part-time,Divorced,1,0,Car,1,0,2019-06-23
+L0369,21,110039,25757,556,154,1,12.96,48,0.25,High School,Self-employed,Single,1,1,Home,0,1,2021-12-11
+L0370,33,101970,58990,602,284,4,13.44,12,0.08,High School,Self-employed,Married,1,0,Personal,1,1,2021-01-17
+L0371,38,61276,9478,778,268,8,8.97,36,0.13,PhD,Unemployed,Single,1,0,Home,0,1,2019-01-26
+L0372,41,142448,59706,792,166,4,14.6,12,0.53,High School,Self-employed,Single,1,1,Business,0,0,2022-12-16
+L0373,24,54803,45726,706,200,3,4.75,24,0.37,Bachelor,Full-time,Married,1,0,Car,1,0,2021-04-25
+L0374,37,129857,43340,806,201,1,8.43,48,0.27,High School,Full-time,Divorced,0,1,Car,0,1,2020-01-30
+L0375,22,104510,40817,720,232,6,6.88,24,0.24,PhD,Full-time,Married,1,0,Education,1,1,2021-10-14
+L0376,39,88053,51776,560,18,2,9.36,48,0.16,High School,Self-employed,Single,0,0,Car,0,0,2022-12-05
+L0377,51,33014,52388,379,139,5,10.47,24,0.53,High School,Full-time,Single,1,1,Education,0,1,2021-08-24
+L0378,26,144873,8993,366,198,2,12.42,60,0.11,PhD,Full-time,Married,1,1,Home,0,1,2021-11-14
+L0379,24,32144,54001,497,105,2,13.31,36,0.06,Master,Self-employed,Single,0,1,Personal,0,0,2022-06-12
+L0380,40,130913,21389,811,95,6,9.08,60,0.54,Bachelor,Part-time,Single,0,0,Business,1,1,2020-11-02
+L0381,56,61190,14505,452,96,2,11.61,48,0.2,High School,Full-time,Single,1,1,Business,0,0,2020-02-16
+L0382,58,116627,6242,599,92,8,9.17,48,0.26,Master,Part-time,Single,1,0,Personal,1,0,2019-01-10
+L0383,36,38957,19051,467,206,4,14.93,12,0.38,High School,Part-time,Married,0,0,Education,1,0,2024-02-11
+L0384,22,139863,21191,416,216,6,14.45,36,0.54,PhD,Full-time,Single,0,1,Business,1,0,2023-10-08
+L0385,52,131842,6606,699,200,7,9.32,60,0.13,Master,Self-employed,Married,1,1,Home,0,0,2019-03-13
+L0386,48,29322,36543,363,94,3,13.67,24,0.52,Bachelor,Part-time,Married,1,0,Car,1,0,2019-06-29
+L0387,60,139051,29420,820,1,7,7.33,12,0.07,Master,Full-time,Single,1,1,Personal,1,0,2022-08-26
+L0388,53,116762,37040,426,269,8,8.04,48,0.36,Master,Full-time,Married,1,1,Car,0,0,2021-12-21
+L0389,40,98574,10777,582,23,8,10.47,36,0.17,Master,Full-time,Single,1,1,Car,1,1,2020-06-02
+L0390,40,63110,21148,559,39,6,14.87,60,0.18,PhD,Part-time,Married,1,1,Home,0,1,2024-04-29
+L0391,39,83006,49639,845,227,8,4.03,24,0.42,Master,Unemployed,Married,1,0,Car,1,1,2019-06-17
+L0392,55,131219,28541,647,59,5,8.69,60,0.19,PhD,Full-time,Married,0,0,Car,0,0,2020-05-23
+L0393,24,145953,51720,618,46,4,9.94,48,0.15,Bachelor,Part-time,Married,0,1,Car,1,0,2022-05-06
+L0394,31,80751,7745,364,80,8,8.22,60,0.41,Master,Part-time,Married,0,1,Business,0,1,2021-10-29
+L0395,25,112728,6089,556,13,4,9.37,24,0.2,High School,Unemployed,Married,0,0,Personal,0,1,2019-12-04
+L0396,49,132070,28917,784,46,7,13.69,24,0.24,Bachelor,Part-time,Married,1,1,Home,1,1,2021-06-03
+L0397,32,130546,38598,579,184,9,12.66,24,0.24,Bachelor,Full-time,Divorced,0,1,Business,0,1,2019-11-09
+L0398,50,114794,45721,730,181,1,7.34,48,0.3,Master,Self-employed,Married,1,1,Home,1,0,2019-01-27
+L0399,48,111789,28903,362,184,6,6.83,12,0.33,PhD,Part-time,Divorced,1,0,Business,0,0,2019-12-29
+L0400,32,92796,8667,597,44,7,5.13,60,0.41,Bachelor,Part-time,Single,1,1,Car,0,1,2019-12-17
+L0401,48,113356,54303,442,276,5,9.68,12,0.28,Master,Full-time,Single,0,0,Business,0,1,2019-12-01
+L0402,27,34592,8813,362,137,8,13.08,12,0.36,Bachelor,Full-time,Divorced,1,1,Business,1,1,2020-06-17
+L0403,42,53180,38935,391,279,1,11.17,24,0.46,High School,Full-time,Married,1,0,Home,0,1,2020-12-26
+L0404,47,120853,8389,363,236,7,5.23,48,0.06,Master,Self-employed,Divorced,1,1,Personal,1,1,2024-04-26
+L0405,46,137142,39478,727,247,7,11.09,60,0.19,Bachelor,Part-time,Married,1,1,Personal,1,0,2022-04-26
+L0406,58,135471,38029,491,214,4,12.98,48,0.37,Bachelor,Self-employed,Married,1,1,Education,1,1,2023-09-30
+L0407,33,102346,24304,816,163,3,12.83,24,0.23,Master,Unemployed,Married,0,0,Car,0,0,2020-04-18
+L0408,43,36387,58550,518,247,4,6.04,48,0.42,High School,Part-time,Single,0,1,Car,1,0,2019-11-13
+L0409,55,75962,49980,800,23,9,7.92,48,0.29,PhD,Unemployed,Single,0,0,Car,0,1,2020-12-15
+L0410,37,131036,31132,439,88,7,11.5,48,0.43,Bachelor,Unemployed,Single,0,1,Business,0,1,2024-06-19
+L0411,49,102558,37770,438,262,1,13.52,12,0.14,High School,Part-time,Single,1,0,Business,0,0,2022-07-16
+L0412,42,93827,11943,377,78,2,13.32,60,0.2,Master,Part-time,Married,0,1,Education,1,1,2022-04-11
+L0413,57,88299,50579,606,64,9,15.98,36,0.45,Bachelor,Part-time,Divorced,1,0,Business,1,1,2022-11-03
+L0414,53,34232,6198,565,159,5,4.47,36,0.11,Master,Part-time,Single,0,1,Personal,0,0,2020-06-04
+L0415,45,37687,50764,415,293,1,5.7,24,0.4,PhD,Self-employed,Single,1,1,Personal,1,1,2020-05-12
+L0416,24,48893,56442,823,59,5,11.59,24,0.53,Bachelor,Self-employed,Divorced,1,1,Education,1,1,2019-06-08
+L0417,26,67574,57531,821,123,4,9.72,60,0.17,PhD,Unemployed,Divorced,1,1,Car,0,1,2022-03-22
+L0418,54,88192,35034,658,296,7,6.2,12,0.1,Bachelor,Full-time,Single,1,0,Education,1,1,2021-01-11
+L0419,52,40162,56370,484,9,1,9.9,60,0.35,PhD,Part-time,Married,1,0,Car,0,1,2022-11-08
+L0420,51,51640,18773,725,272,4,13.14,36,0.23,Bachelor,Full-time,Divorced,1,0,Education,0,0,2022-08-08
+L0421,52,117473,29488,546,268,2,8.61,48,0.4,Bachelor,Unemployed,Married,0,0,Personal,1,0,2022-12-22
+L0422,28,33542,19217,524,177,3,7.16,48,0.13,PhD,Unemployed,Married,1,0,Car,1,1,2024-04-22
+L0423,49,113745,33686,525,168,3,6.3,24,0.19,PhD,Part-time,Divorced,0,1,Business,1,0,2020-09-11
+L0424,24,103690,38129,634,13,9,7.37,60,0.13,Bachelor,Self-employed,Married,1,1,Car,0,0,2019-05-02
+L0425,47,102433,21543,682,297,3,15.68,48,0.36,PhD,Unemployed,Married,0,1,Car,1,0,2020-03-18
+L0426,32,116953,36383,548,163,7,13.34,48,0.41,PhD,Self-employed,Divorced,0,0,Education,1,1,2024-03-15
+L0427,50,113097,14372,467,42,7,9.91,24,0.17,Bachelor,Part-time,Single,1,1,Home,0,1,2024-05-25
+L0428,35,25322,5481,818,48,7,9.12,12,0.5,Bachelor,Full-time,Divorced,0,0,Car,1,1,2022-12-06
+L0429,34,101165,18899,491,170,9,10.13,48,0.16,PhD,Unemployed,Single,0,1,Car,1,1,2020-09-26
+L0430,47,98072,9724,461,119,5,10.12,12,0.44,PhD,Unemployed,Single,1,0,Car,0,1,2021-09-03
+L0431,21,36918,54774,682,177,10,11.71,36,0.35,Master,Full-time,Married,0,1,Business,0,1,2019-04-28
+L0432,23,88161,23714,667,66,7,7.14,24,0.58,Master,Part-time,Married,1,1,Business,0,0,2020-01-20
+L0433,55,81727,47229,541,18,7,10.88,24,0.59,PhD,Unemployed,Single,0,0,Education,0,1,2023-08-31
+L0434,25,64002,21408,680,190,1,7.3,12,0.06,PhD,Full-time,Divorced,1,1,Business,1,0,2022-07-11
+L0435,35,63993,7095,497,65,3,7.19,12,0.56,High School,Self-employed,Married,1,0,Car,0,0,2021-08-15
+L0436,30,50385,53790,721,278,4,7.34,36,0.12,PhD,Unemployed,Single,0,0,Education,1,0,2019-05-13
+L0437,39,62080,34514,647,260,4,14.17,12,0.18,PhD,Self-employed,Married,0,0,Education,1,0,2019-01-06
+L0438,42,59015,27973,394,292,7,6.06,60,0.28,Master,Full-time,Single,0,1,Education,0,1,2021-10-08
+L0439,26,38129,47966,398,70,5,4.32,60,0.47,Bachelor,Unemployed,Single,1,0,Car,0,1,2019-08-20
+L0440,42,113916,43249,621,163,10,4.56,36,0.07,High School,Unemployed,Single,0,0,Car,0,1,2019-05-19
+L0441,49,148544,5293,673,212,5,4.03,36,0.38,Master,Unemployed,Divorced,0,1,Education,1,0,2019-04-04
+L0442,40,76300,14926,702,200,2,9.03,12,0.23,Bachelor,Full-time,Married,1,0,Education,1,0,2019-11-22
+L0443,24,149158,41065,529,5,10,9.65,60,0.09,High School,Full-time,Divorced,1,0,Personal,1,1,2022-08-22
+L0444,40,49889,59968,506,144,10,8.2,60,0.26,High School,Unemployed,Married,0,1,Personal,0,1,2020-03-11
+L0445,44,112342,28119,426,100,10,4.72,36,0.27,Bachelor,Unemployed,Single,1,0,Business,1,0,2020-05-24
+L0446,44,104116,34675,621,72,8,8.88,24,0.1,Master,Unemployed,Married,1,1,Education,0,0,2019-06-05
+L0447,46,39079,14856,765,248,1,13.14,48,0.21,High School,Full-time,Divorced,1,0,Home,1,0,2023-01-23
+L0448,24,27536,29351,833,51,7,10.77,60,0.31,PhD,Self-employed,Married,1,1,Education,0,1,2021-10-16
+L0449,47,100179,27693,579,61,8,11.49,60,0.07,Bachelor,Self-employed,Married,0,1,Car,1,0,2022-08-07
+L0450,23,103451,19949,648,297,9,4.36,24,0.45,PhD,Part-time,Divorced,0,0,Education,1,1,2021-06-22
+L0451,34,134992,15868,462,201,5,7.37,48,0.52,Master,Unemployed,Divorced,1,0,Car,1,1,2023-11-27
+L0452,21,93048,52154,790,228,7,7.01,60,0.24,Master,Full-time,Single,0,0,Education,0,1,2020-07-04
+L0453,58,66787,25451,699,44,10,10.85,48,0.58,Bachelor,Full-time,Divorced,0,1,Personal,0,1,2020-09-20
+L0454,49,76349,55941,719,121,3,4.92,60,0.51,Master,Self-employed,Married,1,0,Personal,1,0,2021-02-11
+L0455,60,86740,2062,430,121,3,7.87,36,0.48,Bachelor,Part-time,Married,1,0,Car,1,1,2024-03-15
+L0456,25,114294,28950,747,280,9,4.72,12,0.51,Bachelor,Part-time,Married,0,0,Education,1,0,2020-07-13
+L0457,52,93307,28346,823,255,4,6.41,60,0.25,Bachelor,Full-time,Married,0,0,Education,0,1,2022-06-05
+L0458,57,27979,37785,410,194,4,14.41,36,0.2,PhD,Part-time,Married,1,0,Personal,1,0,2020-03-23
+L0459,31,120756,14400,727,118,8,9.94,36,0.09,High School,Full-time,Divorced,0,0,Car,1,1,2022-07-31
+L0460,28,134000,14848,744,12,3,15.49,60,0.57,Bachelor,Unemployed,Divorced,1,0,Education,1,0,2021-04-04
+L0461,53,89860,42832,611,237,9,9.91,36,0.33,Master,Full-time,Single,0,1,Education,0,0,2020-03-18
+L0462,24,82552,37231,605,77,5,9.77,60,0.25,Master,Unemployed,Married,0,0,Education,1,0,2024-02-07
+L0463,45,74651,23408,388,153,9,15.35,48,0.34,PhD,Part-time,Divorced,1,1,Car,1,1,2019-11-04
+L0464,56,52921,24530,484,122,3,10.15,36,0.58,Bachelor,Unemployed,Single,1,0,Business,0,0,2024-04-17
+L0465,46,73373,44105,484,116,10,9.47,36,0.38,PhD,Part-time,Married,0,0,Business,1,1,2019-10-11
+L0466,33,112767,37060,782,97,8,7.82,36,0.1,Master,Part-time,Single,1,1,Car,0,1,2022-03-21
+L0467,56,106903,15153,509,120,7,11.45,36,0.55,Master,Part-time,Divorced,1,0,Personal,0,1,2022-08-17
+L0468,22,93715,17732,548,109,2,12.92,12,0.16,Bachelor,Self-employed,Married,1,0,Personal,0,1,2021-11-24
+L0469,53,127682,40247,611,111,8,6.77,12,0.14,High School,Full-time,Single,1,1,Home,0,1,2021-03-17
+L0470,48,59867,45688,715,29,1,15.31,12,0.17,High School,Unemployed,Divorced,0,1,Business,1,1,2019-10-19
+L0471,50,93754,4252,692,30,10,14.62,24,0.32,High School,Full-time,Divorced,1,0,Car,0,1,2022-04-17
+L0472,26,80641,58610,769,161,6,15.5,60,0.31,PhD,Part-time,Divorced,0,1,Home,1,0,2019-03-04
+L0473,42,114952,9870,815,215,8,6.06,48,0.4,Master,Unemployed,Divorced,0,1,Car,1,0,2021-08-24
+L0474,35,102867,6710,642,49,5,4.52,48,0.27,High School,Unemployed,Divorced,0,0,Education,1,1,2019-10-17
+L0475,42,60911,41787,646,85,4,10.27,48,0.34,PhD,Full-time,Married,1,0,Home,0,0,2019-02-25
+L0476,48,132146,34772,736,145,7,14.64,36,0.34,Master,Full-time,Single,0,0,Home,0,0,2019-06-12
+L0477,31,93664,44851,765,86,4,5.1,12,0.41,Bachelor,Unemployed,Divorced,0,1,Home,1,0,2021-02-17
+L0478,28,126141,51900,591,134,9,4.91,36,0.48,High School,Full-time,Single,0,0,Business,1,0,2019-09-23
+L0479,27,47177,56841,442,42,10,6.12,60,0.39,PhD,Self-employed,Single,1,1,Education,1,0,2019-11-02
+L0480,52,34530,33954,818,129,4,4.09,60,0.28,PhD,Full-time,Divorced,0,0,Business,1,0,2020-12-07
+L0481,22,125259,31539,422,196,5,12.81,60,0.22,High School,Self-employed,Single,1,0,Home,1,1,2023-10-01
+L0482,46,129349,38106,374,231,4,11.49,60,0.42,Master,Unemployed,Single,0,1,Home,0,1,2019-04-12
+L0483,50,38911,50251,803,20,3,15.53,12,0.07,Bachelor,Unemployed,Divorced,1,0,Home,1,1,2023-09-12
+L0484,56,74853,15123,639,117,6,11.7,60,0.56,PhD,Self-employed,Single,0,0,Business,0,0,2024-03-30
+L0485,48,127329,12121,771,58,3,7.2,12,0.06,PhD,Part-time,Married,1,1,Education,0,1,2021-05-28
+L0486,53,33194,22378,352,300,8,4.84,60,0.25,Master,Part-time,Single,0,0,Business,0,0,2023-02-25
+L0487,29,59067,9344,444,29,2,8.86,48,0.29,High School,Part-time,Divorced,0,0,Education,0,0,2023-09-16
+L0488,51,93012,6171,809,153,7,7.19,60,0.05,Bachelor,Full-time,Married,0,0,Car,0,1,2023-06-05
+L0489,32,92667,13839,628,116,10,5.9,12,0.49,Master,Full-time,Married,1,1,Education,1,1,2019-02-16
+L0490,51,141369,15456,741,184,6,11.75,60,0.57,Master,Self-employed,Divorced,0,1,Personal,0,0,2024-06-19
+L0491,36,128199,59460,450,2,6,5.08,12,0.1,Bachelor,Self-employed,Married,1,0,Education,0,1,2023-07-20
+L0492,59,46925,37540,832,146,10,6.31,36,0.24,High School,Full-time,Married,1,0,Business,0,1,2020-10-05
+L0493,23,42377,36145,540,31,10,5.73,60,0.5,PhD,Unemployed,Divorced,0,1,Home,1,0,2019-05-19
+L0494,39,88724,11631,394,153,8,9.38,48,0.28,Bachelor,Unemployed,Single,0,0,Home,1,0,2019-11-27
+L0495,27,32885,7040,674,198,3,7.19,12,0.28,PhD,Part-time,Married,1,1,Car,0,0,2021-12-18
+L0496,23,111583,14573,391,51,6,5.74,24,0.59,PhD,Self-employed,Divorced,1,1,Education,0,0,2021-05-31
+L0497,38,99018,14556,728,224,4,7.35,36,0.46,High School,Self-employed,Divorced,1,1,Car,0,1,2020-04-19
+L0498,60,83537,8277,442,295,2,11.6,36,0.23,Bachelor,Unemployed,Divorced,0,0,Education,1,0,2019-02-18
+L0499,52,65626,45534,817,13,2,14.49,36,0.1,Bachelor,Unemployed,Single,1,1,Education,0,0,2021-01-12
+L0500,50,83886,52083,503,201,5,12.66,24,0.33,Master,Full-time,Single,0,1,Business,0,0,2023-04-04
